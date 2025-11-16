@@ -1,0 +1,111 @@
+<!--Copyright by Planitar-->
+<svg class="floor" viewBox="1333.5 2667.0 9207.5 9163.3" id="floor3" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+<style type="text/css">.wallitem{shape-rendering:geometricPrecision; stroke:none} .room{shape-rendering:geometricPrecision; stroke:none; fill:#E0E0E0; stroke-width:30} .arrows{fill:black; stroke:none} .door-rect{shape-rendering:geometricPrecision; fill:#dfdfdf} .window-rect{shape-rendering:geometricPrecision; fill:#4fb0e2} .wall{shape-rendering:geometricPrecision; fill:black} .ceiling{display:none} .ceiling-line{fill:none; stroke:red; stroke-width:15} .ceiling-beam{shape-rendering:geometricPrecision; fill:red} .halfwall-outline{shape-rendering:geometricPrecision; stroke:black; stroke-width:7; fill:none} .halfwall-fill{shape-rendering:geometricPrecision; stroke:none; fill:#aaa} .dashline{stroke:black; stroke-width:18; stroke-dasharray: 40} .excluded{fill:none} .line{fill:none; stroke:black; stroke-width:15} .premium{display:none} .storage{fill:#E8DFD1} .living{fill:#FFF9E3} .office{fill:#FFF1CC} .dining{fill:#E8DFD1} .laundry{fill:#E8DFD1} .bathroom{fill:#C0E6FF} .bedroom{fill:#FFF1CC} .kitchen{fill:#E6F2EC} .utility{fill:#E8DFD1}  #rooms.ansi .unfinished{fill:none;} #rooms.ansi .room.unfinished{fill:none;}   .excluded{fill:none;} .room.excluded{fill:none;}   #rooms.ansi .void-space:not(.unfinished){fill:black;} #rooms.ansi .void-space .room:not(.unfinished){fill:black;}  #rooms.ansi .room.void-space:not(.unfinished){fill:black;} #rooms.ansi .room .void-space .room:not(.unfinished){fill:black;}  .void-space:not(.excluded){fill:black;} .void-space .room:not(.excluded){fill:black;}  .room.void-space:not(.excluded){fill:black;} .room .void-space .room:not(.excluded){fill:black;} .arrows{visibility: hidden}#room107 .arrows{visibility: visible}#labels g rect{fill: none}</style>
+<g id="rooms" class="ansi">
+<g class="room void-space excluded" id="room115">
+<polygon points="5143.5,3079.7 4362.4,3079.7 4362.4,3556.0 5143.5,3556.0 5143.5,3079.7 "/>
+<g class="arrows">
+<polygon points="0.0, 0.0 -46.0, 161.0 0.0, 127.0 46.0, 161.0 " transform="translate(4362.4 3317.0) rotate(-90.00)"/>
+<polygon points="0.0, 0.0 -46.0, 161.0 0.0, 127.0 46.0, 161.0 " transform="translate(5143.5 3317.0) rotate(-270.00)"/>
+<polygon points="0.0, 0.0 -46.0, 161.0 0.0, 127.0 46.0, 161.0 " transform="translate(4753.0 3079.7) rotate(0.00)"/>
+<polygon points="0.0, 0.0 -46.0, 161.0 0.0, 127.0 46.0, 161.0 " transform="translate(4753.0 3556.0) rotate(-180.00)"/>
+</g>
+</g>
+<g class="room other excluded" id="room107">
+<polygon points="4248.2,3079.7 1739.9,3079.7 1739.9,7137.4 3638.6,7137.4 3638.5,11423.5 10134.6,11417.5 10134.6,6877.0 7842.3,6877.0 7842.3,7581.9 7842.3,7632.7 5969.0,7632.7 5969.0,6832.6 7493.0,6832.6 7493.0,6883.4 7842.3,6877.0 10134.6,6877.0 10134.6,3079.8 5257.8,3079.7 5257.8,3670.3 4248.2,3670.3 4248.2,3079.7 "/>
+<g class="arrows">
+<polygon points="0.0, 0.0 -46.0, 161.0 0.0, 127.0 46.0, 161.0 " transform="translate(1739.9 6380.4) rotate(-90.00)"/>
+<polygon points="0.0, 0.0 -46.0, 161.0 0.0, 127.0 46.0, 161.0 " transform="translate(10134.6 6380.4) rotate(-270.00)"/>
+<polygon points="0.0, 0.0 -46.0, 161.0 0.0, 127.0 46.0, 161.0 " transform="translate(6837.8 3079.7) rotate(0.00)"/>
+<polygon points="0.0, 0.0 -46.0, 161.0 0.0, 127.0 46.0, 161.0 " transform="translate(6837.8 11420.5) rotate(-180.00)"/>
+</g>
+</g>
+<g class="room stairs excluded" id="room108">
+<polygon points="6019.8,7581.9 7842.3,7581.9 7842.3,6877.0 7493.0,6883.4 6019.8,6883.4 6019.8,7581.9 "/>
+<g class="arrows">
+<polygon points="0.0, 0.0 -46.0, 161.0 0.0, 127.0 46.0, 161.0 " transform="translate(6019.8 7230.0) rotate(-90.00)"/>
+<polygon points="0.0, 0.0 -46.0, 161.0 0.0, 127.0 46.0, 161.0 " transform="translate(7842.3 7230.0) rotate(-270.00)"/>
+<polygon points="0.0, 0.0 -46.0, 161.0 0.0, 127.0 46.0, 161.0 " transform="translate(6930.2 6883.4) rotate(0.00)"/>
+<polygon points="0.0, 0.0 -46.0, 161.0 0.0, 127.0 46.0, 161.0 " transform="translate(6930.2 7581.9) rotate(-180.00)"/>
+</g>
+</g>
+</g>
+<g id="cosmeticlines">
+<path d="M5143.5 3079.8 L4362.4 3556.0 " class="line"/>
+<path d="M4362.4 3079.8 L5143.5 3556.0 " class="line"/>
+<path d="M7842.3 6877.0 L7842.3 7581.9 " class="line"/>
+<path d="M6019.8 7581.9 L7842.3 7581.9 " class="line"/>
+<path d="M6019.8 6877.0 L7842.3 6877.0 " class="line"/>
+<path d="M7575.5 6877.0 L7575.5 7581.9 " class="line"/>
+<path d="M7702.5 7245.3 L7575.5 7245.3 " class="line"/>
+<path d="M7315.2 6877.0 L7315.2 7581.9 " class="line"/>
+<path d="M7575.5 7245.3 L7315.2 7245.3 " class="line"/>
+<path d="M7054.8 6877.0 L7054.8 7581.9 " class="line"/>
+<path d="M7315.2 7245.3 L7054.8 7245.3 " class="line"/>
+<path d="M6800.8 6877.0 L6800.8 7581.9 " class="line"/>
+<path d="M7054.8 7245.3 L6800.8 7245.3 " class="line"/>
+<path d="M6540.5 6877.0 L6540.5 7581.9 " class="line"/>
+<path d="M6800.8 7245.3 L6540.5 7245.3 " class="line"/>
+<path d="M6280.1 6877.0 L6280.1 7581.9 " class="line"/>
+<path d="M6540.5 7245.3 L6280.1 7245.3 " class="line"/>
+<path d="M6019.8 6877.0 L6019.8 7581.9 " class="line"/>
+<path d="M6153.1 7245.3 L6248.4 7346.9 " class="line"/>
+<path d="M6153.1 7245.3 L6248.4 7143.8 " class="line"/>
+<path d="M6280.1 7245.3 L6153.1 7245.3 " class="line"/>
+</g>
+<g class="premium" id="objectlines"/>
+<g id="walls">
+<g>
+<path d="M7493.0 6883.4 6019.8 6883.4 5994.4 6858.0 5969.0 6832.6 7493.0 6832.6 7493.0 6858.0 Z" class="halfwall-fill"/>
+<path d="M7493.0 6883.4 L6019.8 6883.4 M5969.0 6832.6 L7493.0 6832.6 L7493.0 6883.4 " class="halfwall-outline"/>
+</g>
+<g>
+<path d="M6019.8 6883.4 6019.8 7581.9 5994.4 7607.3 5969.0 7632.7 5969.0 6832.6 5994.4 6858.0 Z" class="halfwall-fill"/>
+<path d="M6019.8 6883.4 L6019.8 7581.9 M5969.0 7632.7 L5969.0 6832.6 " class="halfwall-outline"/>
+</g>
+<g>
+<path d="M6019.8 7581.9 7842.3 7581.9 7842.3 7607.3 7842.3 7632.7 5969.0 7632.7 5994.4 7607.3 Z" class="halfwall-fill"/>
+<path d="M6019.8 7581.9 L7842.3 7581.9 L7842.3 7632.7 L5969.0 7632.7 " class="halfwall-outline"/>
+</g>
+<path d="M5200.6 2667.0 10541.0 2667.0 10337.8 2813.0 10134.6 3079.7 5257.8 3079.7 5200.6 2813.0 ZM4305.3 2667.0 5200.6 2667.0 5200.6 2813.0 5143.5 3079.7 4362.4 3079.7 4305.3 2813.0 ZM1333.5 2667.0 4305.3 2667.0 4305.3 2813.0 4248.2 3079.7 1739.9 3079.7 1447.8 2813.0 ZM1739.9 7137.4 3638.6 7137.4 3467.1 7270.8 3225.8 7543.8 1333.5 7543.8 1447.8 7270.8 ZM3638.5 11423.5 10134.6 11417.5 10337.8 11620.5 10541.0 11823.5 3225.8 11830.3 3467.1 11626.8 ZM10134.6 11417.5 10134.6 6877.0 10337.8 6877.0 10541.0 6877.0 10541.0 11823.5 10337.8 11620.5 ZM5143.5 3556.0 5143.5 3079.7 5200.6 2813.0 5257.8 3079.7 5257.8 3670.3 5200.6 3613.1 ZM4362.4 3556.0 5143.5 3556.0 5200.6 3613.1 5257.8 3670.3 4248.2 3670.3 4305.3 3613.1 ZM4362.4 3079.7 4362.4 3556.0 4305.3 3613.1 4248.2 3670.3 4248.2 3079.7 4305.3 2813.0 ZM3638.5 7137.4 3638.5 11423.5 3467.1 11626.8 3225.8 11830.3 3225.8 7543.8 3467.1 7270.8 ZM1739.9 3079.7 1739.9 7137.4 1447.8 7270.8 1333.5 7543.8 1333.5 2667.0 1447.8 2813.0 ZM10134.6 6877.0 10134.6 3079.8 10337.8 2813.0 10541.0 2667.0 10541.0 6877.0 10337.8 6877.0 Z" class="wall"/>
+</g>
+<symbol viewBox="0 0 118 25" id="file-windows-1-Standard.svg" preserveAspectRatio="none">
+<path d="M0 9.1h118 M0 16.9h118" fill="none" stroke="#000"/>
+</symbol>
+<symbol viewBox="0 0 200 200" id="file-objects-STRUCTURAL-Column_R.svg" preserveAspectRatio="none">
+<rect width="200" y="0" height="200" x="0"/>
+</symbol>
+<g id="structural-objects">
+<g class="window" id="window63" transform="translate(3432.2,  9580.5) rotate(-270.00) scale(1, 1)">
+<rect width="914.39999999999998" class="window-rect" y="-206.375" height="412.75" x="-457.19999999999999"/>
+<use xlink:href="#file-windows-1-Standard.svg" width="914.39999999999998" y="-206.375" height="412.75" x="-457.19999999999999"/>
+</g>
+<g class="window" id="window61" transform="translate(1536.7,  4161.2) rotate(-270.00) scale(1, 1)">
+<rect width="914.39999999999998" class="window-rect" y="-203.19999999999999" height="406.39999999999998" x="-457.19999999999999"/>
+<use xlink:href="#file-windows-1-Standard.svg" width="914.39999999999998" y="-203.19999999999999" height="406.39999999999998" x="-457.19999999999999"/>
+</g>
+<g class="window" id="window62" transform="translate(1536.7,  6032.0) rotate(-270.00) scale(1, 1)">
+<rect width="914.39999999999998" class="window-rect" y="-203.19999999999999" height="406.39999999999998" x="-457.19999999999999"/>
+<use xlink:href="#file-windows-1-Standard.svg" width="914.39999999999998" y="-203.19999999999999" height="406.39999999999998" x="-457.19999999999999"/>
+</g>
+<g class="window" id="window60" transform="translate(10337.8,  5592.4) rotate(-90.00) scale(1, 1)">
+<rect width="914.39999999999998" class="window-rect" y="-203.19999999999999" height="406.39999999999998" x="-457.19999999999999"/>
+<use xlink:href="#file-windows-1-Standard.svg" width="914.39999999999998" y="-203.19999999999999" height="406.39999999999998" x="-457.19999999999999"/>
+</g>
+<g class="object" id="object1" transform="translate(6892.3,  6737.7) rotate(0.00) scale(1, 1)">
+<use xlink:href="#file-objects-STRUCTURAL-Column_R.svg" width="132.7267136429532" y="-66.3633568214766" height="132.7267136429532" x="-66.3633568214766"/>
+</g>
+<g class="object" id="object2" transform="translate(6854.1,  7651.9) rotate(0.00) scale(1, 1)">
+<use xlink:href="#file-objects-STRUCTURAL-Column_R.svg" width="132.7267136429532" y="-66.3633568214766" height="132.7267136429532" x="-66.3633568214766"/>
+</g>
+</g>
+<g class="premium" id="nonstructural-objects"/>
+<g class="ceiling" id="ceilingLines"/>
+<g class="ceiling" id="ceiling-objects"/>
+<defs>
+<mask id="floor3__wall-holes">
+<rect width="9207.5" fill="white" y="2667.0" height="9163.3" x="1333.5"/>
+<path d="M3648.5 9133.3 3648.5 10027.7 3215.8 10027.7 3215.8 9133.3 3648.5 9133.3 ZM1749.9 3714.0 1749.9 4608.4 1323.5 4608.4 1323.5 3714.0 1749.9 3714.0 ZM1749.9 5584.8 1749.9 6479.2 1323.5 6479.2 1323.5 5584.8 1749.9 5584.8 ZM10124.6 6039.6 10124.6 5145.2 10551.0 5145.2 10551.0 6039.6 10124.6 6039.6 Z" fill="black"/>
+</mask>
+</defs>
+<g id="labels"><g><rect x="1930.859375" y="3809.184743" width="5267.000000" height="2812.000000"  transform="rotate(-0.000000, 4564.359375, 5215.184743)" /><text text-anchor="middle" font-size="132.481446" font-family="Arial" transform="translate(4564.359375 5192.662897) rotate(-0.000000)">ATTIC</text><text text-anchor="middle" font-size="132.481446" font-family="Arial" transform="translate(4564.359375 5336.405266) rotate(-0.000000)">8.40m x 8.34m</text></g><g><text text-anchor="middle" alignment-baseline="middle" font-size="132.481446" font-family="Arial" transform="translate(8094.285714 7245.000000) rotate(-0.000000)">DN</text></g></g></svg>
